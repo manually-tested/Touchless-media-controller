@@ -64,3 +64,4 @@ This project turns an HC-SR04 ultrasonic sensor into a touchless media toggle. W
 - Serial communication between Arduino and Python.
 - Debouncing logic to prevent repeated commands from being triggered too quickly.
   
+#### trying smthing here doc 
